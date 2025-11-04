@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392985246075",
+    "project_id": "ashik-ecommerce",
+    "storage_bucket": "ashik-ecommerce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392985246075:android:79bec4be11e47f7b3ae5de",
+        "android_client_info": {
+          "package_name": "com.example.ashik_ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpoayFt8k4DnXozXL5g3gQj1JDYiigJYE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
